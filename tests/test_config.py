@@ -24,6 +24,10 @@ from shared.config import (
     ("TR", "Middle East"),
     ("EG", "Africa"),
     ("ZA", "Africa"),
+    # In the data but once missing from the map, so they fell into "Other"
+    ("LT", "E. Europe"),
+    ("VE", "Latin America"),
+    ("QA", "Middle East"),
 ])
 def test_region_map(code, expected):
     assert REGION_MAP[code] == expected

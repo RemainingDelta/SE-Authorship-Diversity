@@ -53,14 +53,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 1,
+      "female-presenting": 2,
       "male-presenting": 2,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 33.33,
-      "male-presenting": 66.67
+      "female-presenting": 50.0,
+      "male-presenting": 50.0
     }
   },
   {
@@ -101,14 +101,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 2,
+      "female-presenting": 1,
       "male-presenting": 5,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 28.57,
-      "male-presenting": 71.43
+      "female-presenting": 16.67,
+      "male-presenting": 83.33
     }
   },
   {
@@ -134,7 +134,7 @@
     "region": "E. Europe",
     "counts": {
       "female-presenting": 0,
-      "male-presenting": 2,
+      "male-presenting": 5,
       "unclassified": 0,
       "unknown": 0
     },
@@ -149,14 +149,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 4,
-      "male-presenting": 9,
+      "female-presenting": 6,
+      "male-presenting": 11,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 30.77,
-      "male-presenting": 69.23
+      "female-presenting": 35.29,
+      "male-presenting": 64.71
     }
   },
   {
@@ -173,22 +173,6 @@
     "percentages": {
       "female-presenting": 0.0,
       "male-presenting": 100.0
-    }
-  },
-  {
-    "venue": "ECSA",
-    "year": 2008,
-    "joint_wicsa_ecsa": false,
-    "region": "Other",
-    "counts": {
-      "female-presenting": 1,
-      "male-presenting": 5,
-      "unclassified": 0,
-      "unknown": 0
-    },
-    "percentages": {
-      "female-presenting": 16.67,
-      "male-presenting": 83.33
     }
   },
   {
@@ -213,14 +197,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 1,
+      "female-presenting": 0,
       "male-presenting": 3,
       "unclassified": 0,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 25.0,
-      "male-presenting": 75.0
+      "female-presenting": 0.0,
+      "male-presenting": 100.0
     }
   },
   {
@@ -277,14 +261,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 6,
+      "female-presenting": 7,
       "male-presenting": 8,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 42.86,
-      "male-presenting": 57.14
+      "female-presenting": 46.67,
+      "male-presenting": 53.33
     }
   },
   {
@@ -325,14 +309,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 2,
+      "female-presenting": 1,
       "male-presenting": 7,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 22.22,
-      "male-presenting": 77.78
+      "female-presenting": 12.5,
+      "male-presenting": 87.5
     }
   },
   {
@@ -373,14 +357,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 6,
+      "female-presenting": 7,
       "male-presenting": 7,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 46.15,
-      "male-presenting": 53.85
+      "female-presenting": 50.0,
+      "male-presenting": 50.0
     }
   },
   {
@@ -423,7 +407,7 @@
     "counts": {
       "female-presenting": 18,
       "male-presenting": 59,
-      "unclassified": 4,
+      "unclassified": 5,
       "unknown": 0
     },
     "percentages": {
@@ -437,14 +421,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 2,
+      "female-presenting": 1,
       "male-presenting": 11,
-      "unclassified": 1,
+      "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 15.38,
-      "male-presenting": 84.62
+      "female-presenting": 8.33,
+      "male-presenting": 91.67
     }
   },
   {
@@ -485,14 +469,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 3,
+      "female-presenting": 6,
       "male-presenting": 5,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 37.5,
-      "male-presenting": 62.5
+      "female-presenting": 54.55,
+      "male-presenting": 45.45
     }
   },
   {
@@ -533,14 +517,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 3,
+      "female-presenting": 0,
       "male-presenting": 2,
       "unclassified": 1,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 60.0,
-      "male-presenting": 40.0
+      "female-presenting": 0.0,
+      "male-presenting": 100.0
     }
   },
   {
@@ -581,14 +565,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 3,
+      "female-presenting": 5,
       "male-presenting": 4,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 42.86,
-      "male-presenting": 57.14
+      "female-presenting": 55.56,
+      "male-presenting": 44.44
     }
   },
   {
@@ -598,13 +582,13 @@
     "region": "Middle East",
     "counts": {
       "female-presenting": 2,
-      "male-presenting": 2,
+      "male-presenting": 3,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 50.0,
-      "male-presenting": 50.0
+      "female-presenting": 40.0,
+      "male-presenting": 60.0
     }
   },
   {
@@ -645,14 +629,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 3,
-      "male-presenting": 8,
+      "female-presenting": 1,
+      "male-presenting": 7,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 27.27,
-      "male-presenting": 72.73
+      "female-presenting": 12.5,
+      "male-presenting": 87.5
     }
   },
   {
@@ -805,14 +789,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 0,
+      "female-presenting": 2,
       "male-presenting": 1,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 0.0,
-      "male-presenting": 100.0
+      "female-presenting": 66.67,
+      "male-presenting": 33.33
     }
   },
   {
@@ -822,7 +806,7 @@
     "region": "Middle East",
     "counts": {
       "female-presenting": 0,
-      "male-presenting": 3,
+      "male-presenting": 4,
       "unclassified": 1,
       "unknown": 0
     },
@@ -869,14 +853,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 3,
-      "male-presenting": 6,
+      "female-presenting": 1,
+      "male-presenting": 5,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 33.33,
-      "male-presenting": 66.67
+      "female-presenting": 16.67,
+      "male-presenting": 83.33
     }
   },
   {
@@ -1205,14 +1189,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 1,
+      "female-presenting": 2,
       "male-presenting": 8,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 11.11,
-      "male-presenting": 88.89
+      "female-presenting": 20.0,
+      "male-presenting": 80.0
     }
   },
   {
@@ -1253,14 +1237,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 1,
+      "female-presenting": 0,
       "male-presenting": 4,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 20.0,
-      "male-presenting": 80.0
+      "female-presenting": 0.0,
+      "male-presenting": 100.0
     }
   },
   {
@@ -1557,14 +1541,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 2,
+      "female-presenting": 3,
       "male-presenting": 3,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 40.0,
-      "male-presenting": 60.0
+      "female-presenting": 50.0,
+      "male-presenting": 50.0
     }
   },
   {
@@ -1574,7 +1558,7 @@
     "region": "Middle East",
     "counts": {
       "female-presenting": 0,
-      "male-presenting": 2,
+      "male-presenting": 3,
       "unclassified": 0,
       "unknown": 0
     },
@@ -1621,14 +1605,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 1,
-      "male-presenting": 4,
+      "female-presenting": 0,
+      "male-presenting": 3,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 20.0,
-      "male-presenting": 80.0
+      "female-presenting": 0.0,
+      "male-presenting": 100.0
     }
   },
   {
@@ -1669,14 +1653,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 1,
+      "female-presenting": 2,
       "male-presenting": 4,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 20.0,
-      "male-presenting": 80.0
+      "female-presenting": 33.33,
+      "male-presenting": 66.67
     }
   },
   {
@@ -1717,14 +1701,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 1,
+      "female-presenting": 0,
       "male-presenting": 9,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 10.0,
-      "male-presenting": 90.0
+      "female-presenting": 0.0,
+      "male-presenting": 100.0
     }
   },
   {
@@ -1845,7 +1829,7 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 1,
+      "female-presenting": 2,
       "male-presenting": 0,
       "unclassified": 0,
       "unknown": 0
@@ -1893,14 +1877,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 4,
+      "female-presenting": 3,
       "male-presenting": 11,
       "unclassified": 1,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 26.67,
-      "male-presenting": 73.33
+      "female-presenting": 21.43,
+      "male-presenting": 78.57
     }
   },
   {
@@ -2037,14 +2021,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 0,
+      "female-presenting": 1,
       "male-presenting": 1,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 0.0,
-      "male-presenting": 100.0
+      "female-presenting": 50.0,
+      "male-presenting": 50.0
     }
   },
   {
@@ -2101,14 +2085,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 1,
+      "female-presenting": 0,
       "male-presenting": 22,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 4.35,
-      "male-presenting": 95.65
+      "female-presenting": 0.0,
+      "male-presenting": 100.0
     }
   },
   {
@@ -2355,6 +2339,22 @@
     "venue": "ICSA",
     "year": 2015,
     "joint_wicsa_ecsa": false,
+    "region": "Latin America",
+    "counts": {
+      "female-presenting": 1,
+      "male-presenting": 0,
+      "unclassified": 0,
+      "unknown": 0
+    },
+    "percentages": {
+      "female-presenting": 100.0,
+      "male-presenting": 0.0
+    }
+  },
+  {
+    "venue": "ICSA",
+    "year": 2015,
+    "joint_wicsa_ecsa": false,
     "region": "North America",
     "counts": {
       "female-presenting": 0,
@@ -2389,14 +2389,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 1,
+      "female-presenting": 0,
       "male-presenting": 4,
       "unclassified": 1,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 20.0,
-      "male-presenting": 80.0
+      "female-presenting": 0.0,
+      "male-presenting": 100.0
     }
   },
   {
@@ -2437,14 +2437,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 0,
+      "female-presenting": 1,
       "male-presenting": 1,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 0.0,
-      "male-presenting": 100.0
+      "female-presenting": 50.0,
+      "male-presenting": 50.0
     }
   },
   {
@@ -2485,14 +2485,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 1,
+      "female-presenting": 0,
       "male-presenting": 9,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 10.0,
-      "male-presenting": 90.0
+      "female-presenting": 0.0,
+      "male-presenting": 100.0
     }
   },
   {
@@ -3254,13 +3254,13 @@
     "region": "Middle East",
     "counts": {
       "female-presenting": 1,
-      "male-presenting": 2,
+      "male-presenting": 3,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 33.33,
-      "male-presenting": 66.67
+      "female-presenting": 25.0,
+      "male-presenting": 75.0
     }
   },
   {
@@ -3277,22 +3277,6 @@
     "percentages": {
       "female-presenting": 19.08,
       "male-presenting": 80.92
-    }
-  },
-  {
-    "venue": "ICSE",
-    "year": 2007,
-    "joint_wicsa_ecsa": false,
-    "region": "Other",
-    "counts": {
-      "female-presenting": 0,
-      "male-presenting": 1,
-      "unclassified": 0,
-      "unknown": 0
-    },
-    "percentages": {
-      "female-presenting": 0.0,
-      "male-presenting": 100.0
     }
   },
   {
@@ -3382,13 +3366,13 @@
     "region": "North America",
     "counts": {
       "female-presenting": 24,
-      "male-presenting": 109,
+      "male-presenting": 110,
       "unclassified": 8,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 18.05,
-      "male-presenting": 81.95
+      "female-presenting": 17.91,
+      "male-presenting": 82.09
     }
   },
   {
@@ -3414,13 +3398,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 5,
-      "male-presenting": 25,
+      "male-presenting": 24,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 16.67,
-      "male-presenting": 83.33
+      "female-presenting": 17.24,
+      "male-presenting": 82.76
     }
   },
   {
@@ -3541,14 +3525,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Asia-Pacific",
     "counts": {
-      "female-presenting": 8,
+      "female-presenting": 9,
       "male-presenting": 21,
       "unclassified": 5,
       "unknown": 2
     },
     "percentages": {
-      "female-presenting": 27.59,
-      "male-presenting": 72.41
+      "female-presenting": 30.0,
+      "male-presenting": 70.0
     }
   },
   {
@@ -3557,14 +3541,14 @@
     "joint_wicsa_ecsa": false,
     "region": "Latin America",
     "counts": {
-      "female-presenting": 3,
+      "female-presenting": 4,
       "male-presenting": 8,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 27.27,
-      "male-presenting": 72.73
+      "female-presenting": 33.33,
+      "male-presenting": 66.67
     }
   },
   {
@@ -3621,14 +3605,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 2,
+      "female-presenting": 0,
       "male-presenting": 5,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 28.57,
-      "male-presenting": 71.43
+      "female-presenting": 0.0,
+      "male-presenting": 100.0
     }
   },
   {
@@ -3718,13 +3702,13 @@
     "region": "North America",
     "counts": {
       "female-presenting": 60,
-      "male-presenting": 262,
+      "male-presenting": 264,
       "unclassified": 22,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 18.63,
-      "male-presenting": 81.37
+      "female-presenting": 18.52,
+      "male-presenting": 81.48
     }
   },
   {
@@ -3750,13 +3734,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 4,
-      "male-presenting": 29,
+      "male-presenting": 27,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 12.12,
-      "male-presenting": 87.88
+      "female-presenting": 12.9,
+      "male-presenting": 87.1
     }
   },
   {
@@ -3846,13 +3830,13 @@
     "region": "North America",
     "counts": {
       "female-presenting": 51,
-      "male-presenting": 216,
+      "male-presenting": 218,
       "unclassified": 22,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 19.1,
-      "male-presenting": 80.9
+      "female-presenting": 18.96,
+      "male-presenting": 81.04
     }
   },
   {
@@ -3878,13 +3862,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 2,
-      "male-presenting": 26,
+      "male-presenting": 24,
       "unclassified": 1,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 7.14,
-      "male-presenting": 92.86
+      "female-presenting": 7.69,
+      "male-presenting": 92.31
     }
   },
   {
@@ -3974,13 +3958,13 @@
     "region": "North America",
     "counts": {
       "female-presenting": 68,
-      "male-presenting": 265,
+      "male-presenting": 267,
       "unclassified": 22,
       "unknown": 3
     },
     "percentages": {
-      "female-presenting": 20.42,
-      "male-presenting": 79.58
+      "female-presenting": 20.3,
+      "male-presenting": 79.7
     }
   },
   {
@@ -4006,13 +3990,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 5,
-      "male-presenting": 49,
+      "male-presenting": 47,
       "unclassified": 1,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 9.26,
-      "male-presenting": 90.74
+      "female-presenting": 9.62,
+      "male-presenting": 90.38
     }
   },
   {
@@ -4023,7 +4007,7 @@
     "counts": {
       "female-presenting": 13,
       "male-presenting": 28,
-      "unclassified": 13,
+      "unclassified": 14,
       "unknown": 4
     },
     "percentages": {
@@ -4070,13 +4054,13 @@
     "region": "North America",
     "counts": {
       "female-presenting": 29,
-      "male-presenting": 130,
+      "male-presenting": 132,
       "unclassified": 12,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 18.24,
-      "male-presenting": 81.76
+      "female-presenting": 18.01,
+      "male-presenting": 81.99
     }
   },
   {
@@ -4086,13 +4070,13 @@
     "region": "W. Europe",
     "counts": {
       "female-presenting": 11,
-      "male-presenting": 70,
+      "male-presenting": 71,
       "unclassified": 9,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 13.58,
-      "male-presenting": 86.42
+      "female-presenting": 13.41,
+      "male-presenting": 86.59
     }
   },
   {
@@ -4102,13 +4086,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 2,
-      "male-presenting": 11,
-      "unclassified": 3,
+      "male-presenting": 8,
+      "unclassified": 2,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 15.38,
-      "male-presenting": 84.62
+      "female-presenting": 20.0,
+      "male-presenting": 80.0
     }
   },
   {
@@ -4118,13 +4102,13 @@
     "region": "Asia-Pacific",
     "counts": {
       "female-presenting": 16,
-      "male-presenting": 41,
+      "male-presenting": 42,
       "unclassified": 8,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 28.07,
-      "male-presenting": 71.93
+      "female-presenting": 27.59,
+      "male-presenting": 72.41
     }
   },
   {
@@ -4182,13 +4166,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 3,
-      "male-presenting": 21,
+      "male-presenting": 20,
       "unclassified": 1,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 12.5,
-      "male-presenting": 87.5
+      "female-presenting": 13.04,
+      "male-presenting": 86.96
     }
   },
   {
@@ -4262,13 +4246,13 @@
     "region": "North America",
     "counts": {
       "female-presenting": 36,
-      "male-presenting": 134,
+      "male-presenting": 135,
       "unclassified": 21,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 21.18,
-      "male-presenting": 78.82
+      "female-presenting": 21.05,
+      "male-presenting": 78.95
     }
   },
   {
@@ -4294,13 +4278,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 1,
-      "male-presenting": 16,
+      "male-presenting": 15,
       "unclassified": 2,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 5.88,
-      "male-presenting": 94.12
+      "female-presenting": 6.25,
+      "male-presenting": 93.75
     }
   },
   {
@@ -4326,13 +4310,13 @@
     "region": "Asia-Pacific",
     "counts": {
       "female-presenting": 10,
-      "male-presenting": 35,
+      "male-presenting": 36,
       "unclassified": 17,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 22.22,
-      "male-presenting": 77.78
+      "female-presenting": 21.74,
+      "male-presenting": 78.26
     }
   },
   {
@@ -4374,13 +4358,13 @@
     "region": "North America",
     "counts": {
       "female-presenting": 19,
-      "male-presenting": 93,
+      "male-presenting": 94,
       "unclassified": 8,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 16.96,
-      "male-presenting": 83.04
+      "female-presenting": 16.81,
+      "male-presenting": 83.19
     }
   },
   {
@@ -4406,13 +4390,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 2,
-      "male-presenting": 4,
+      "male-presenting": 2,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 33.33,
-      "male-presenting": 66.67
+      "female-presenting": 50.0,
+      "male-presenting": 50.0
     }
   },
   {
@@ -4485,14 +4469,14 @@
     "joint_wicsa_ecsa": false,
     "region": "North America",
     "counts": {
-      "female-presenting": 53,
+      "female-presenting": 54,
       "male-presenting": 181,
       "unclassified": 22,
       "unknown": 4
     },
     "percentages": {
-      "female-presenting": 22.65,
-      "male-presenting": 77.35
+      "female-presenting": 22.98,
+      "male-presenting": 77.02
     }
   },
   {
@@ -4517,14 +4501,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 4,
+      "female-presenting": 3,
       "male-presenting": 24,
       "unclassified": 0,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 14.29,
-      "male-presenting": 85.71
+      "female-presenting": 11.11,
+      "male-presenting": 88.89
     }
   },
   {
@@ -4534,13 +4518,13 @@
     "region": "Asia-Pacific",
     "counts": {
       "female-presenting": 30,
-      "male-presenting": 90,
+      "male-presenting": 91,
       "unclassified": 46,
       "unknown": 4
     },
     "percentages": {
-      "female-presenting": 25.0,
-      "male-presenting": 75.0
+      "female-presenting": 24.79,
+      "male-presenting": 75.21
     }
   },
   {
@@ -4630,13 +4614,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 3,
-      "male-presenting": 14,
+      "male-presenting": 13,
       "unclassified": 2,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 17.65,
-      "male-presenting": 82.35
+      "female-presenting": 18.75,
+      "male-presenting": 81.25
     }
   },
   {
@@ -4646,13 +4630,13 @@
     "region": "Asia-Pacific",
     "counts": {
       "female-presenting": 42,
-      "male-presenting": 140,
+      "male-presenting": 141,
       "unclassified": 59,
       "unknown": 4
     },
     "percentages": {
-      "female-presenting": 23.08,
-      "male-presenting": 76.92
+      "female-presenting": 22.95,
+      "male-presenting": 77.05
     }
   },
   {
@@ -4710,13 +4694,13 @@
     "region": "North America",
     "counts": {
       "female-presenting": 55,
-      "male-presenting": 136,
-      "unclassified": 30,
+      "male-presenting": 137,
+      "unclassified": 31,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 28.8,
-      "male-presenting": 71.2
+      "female-presenting": 28.65,
+      "male-presenting": 71.35
     }
   },
   {
@@ -4725,14 +4709,14 @@
     "joint_wicsa_ecsa": false,
     "region": "W. Europe",
     "counts": {
-      "female-presenting": 20,
+      "female-presenting": 21,
       "male-presenting": 94,
       "unclassified": 9,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 17.54,
-      "male-presenting": 82.46
+      "female-presenting": 18.26,
+      "male-presenting": 81.74
     }
   },
   {
@@ -4741,14 +4725,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 2,
-      "male-presenting": 13,
-      "unclassified": 3,
+      "female-presenting": 1,
+      "male-presenting": 11,
+      "unclassified": 2,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 13.33,
-      "male-presenting": 86.67
+      "female-presenting": 8.33,
+      "male-presenting": 91.67
     }
   },
   {
@@ -4758,13 +4742,13 @@
     "region": "Asia-Pacific",
     "counts": {
       "female-presenting": 38,
-      "male-presenting": 130,
+      "male-presenting": 132,
       "unclassified": 66,
       "unknown": 6
     },
     "percentages": {
-      "female-presenting": 22.62,
-      "male-presenting": 77.38
+      "female-presenting": 22.35,
+      "male-presenting": 77.65
     }
   },
   {
@@ -4821,14 +4805,14 @@
     "joint_wicsa_ecsa": false,
     "region": "W. Europe",
     "counts": {
-      "female-presenting": 14,
+      "female-presenting": 15,
       "male-presenting": 107,
       "unclassified": 9,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 11.57,
-      "male-presenting": 88.43
+      "female-presenting": 12.3,
+      "male-presenting": 87.7
     }
   },
   {
@@ -4837,14 +4821,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 3,
-      "male-presenting": 19,
+      "female-presenting": 2,
+      "male-presenting": 17,
       "unclassified": 2,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 13.64,
-      "male-presenting": 86.36
+      "female-presenting": 10.53,
+      "male-presenting": 89.47
     }
   },
   {
@@ -4854,13 +4838,13 @@
     "region": "Asia-Pacific",
     "counts": {
       "female-presenting": 82,
-      "male-presenting": 259,
+      "male-presenting": 260,
       "unclassified": 128,
       "unknown": 8
     },
     "percentages": {
-      "female-presenting": 24.05,
-      "male-presenting": 75.95
+      "female-presenting": 23.98,
+      "male-presenting": 76.02
     }
   },
   {
@@ -4918,13 +4902,13 @@
     "region": "North America",
     "counts": {
       "female-presenting": 63,
-      "male-presenting": 216,
-      "unclassified": 39,
+      "male-presenting": 218,
+      "unclassified": 40,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 22.58,
-      "male-presenting": 77.42
+      "female-presenting": 22.42,
+      "male-presenting": 77.58
     }
   },
   {
@@ -4933,14 +4917,14 @@
     "joint_wicsa_ecsa": false,
     "region": "W. Europe",
     "counts": {
-      "female-presenting": 19,
+      "female-presenting": 20,
       "male-presenting": 95,
       "unclassified": 8,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 16.67,
-      "male-presenting": 83.33
+      "female-presenting": 17.39,
+      "male-presenting": 82.61
     }
   },
   {
@@ -4949,14 +4933,14 @@
     "joint_wicsa_ecsa": false,
     "region": "unknown",
     "counts": {
-      "female-presenting": 5,
-      "male-presenting": 28,
-      "unclassified": 6,
+      "female-presenting": 4,
+      "male-presenting": 25,
+      "unclassified": 5,
       "unknown": 1
     },
     "percentages": {
-      "female-presenting": 15.15,
-      "male-presenting": 84.85
+      "female-presenting": 13.79,
+      "male-presenting": 86.21
     }
   },
   {
@@ -4966,13 +4950,13 @@
     "region": "Asia-Pacific",
     "counts": {
       "female-presenting": 83,
-      "male-presenting": 308,
+      "male-presenting": 311,
       "unclassified": 136,
       "unknown": 15
     },
     "percentages": {
-      "female-presenting": 21.23,
-      "male-presenting": 78.77
+      "female-presenting": 21.07,
+      "male-presenting": 78.93
     }
   },
   {
@@ -5016,7 +5000,7 @@
       "female-presenting": 60,
       "male-presenting": 196,
       "unclassified": 50,
-      "unknown": 2
+      "unknown": 3
     },
     "percentages": {
       "female-presenting": 23.44,
@@ -5046,13 +5030,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 3,
-      "male-presenting": 15,
+      "male-presenting": 12,
       "unclassified": 1,
-      "unknown": 1
+      "unknown": 0
     },
     "percentages": {
-      "female-presenting": 16.67,
-      "male-presenting": 83.33
+      "female-presenting": 20.0,
+      "male-presenting": 80.0
     }
   },
   {
@@ -5078,13 +5062,13 @@
     "region": "Asia-Pacific",
     "counts": {
       "female-presenting": 106,
-      "male-presenting": 393,
+      "male-presenting": 396,
       "unclassified": 228,
       "unknown": 13
     },
     "percentages": {
-      "female-presenting": 21.24,
-      "male-presenting": 78.76
+      "female-presenting": 21.12,
+      "male-presenting": 78.88
     }
   },
   {
@@ -5158,13 +5142,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 5,
-      "male-presenting": 16,
+      "male-presenting": 13,
       "unclassified": 7,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 23.81,
-      "male-presenting": 76.19
+      "female-presenting": 27.78,
+      "male-presenting": 72.22
     }
   },
   {
@@ -5222,13 +5206,13 @@
     "region": "North America",
     "counts": {
       "female-presenting": 96,
-      "male-presenting": 295,
+      "male-presenting": 296,
       "unclassified": 55,
       "unknown": 6
     },
     "percentages": {
-      "female-presenting": 24.55,
-      "male-presenting": 75.45
+      "female-presenting": 24.49,
+      "male-presenting": 75.51
     }
   },
   {
@@ -5254,13 +5238,13 @@
     "region": "unknown",
     "counts": {
       "female-presenting": 6,
-      "male-presenting": 32,
+      "male-presenting": 31,
       "unclassified": 8,
       "unknown": 0
     },
     "percentages": {
-      "female-presenting": 15.79,
-      "male-presenting": 84.21
+      "female-presenting": 16.22,
+      "male-presenting": 83.78
     }
   }
 ]

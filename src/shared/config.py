@@ -100,6 +100,7 @@ REGION_MAP = {
     "RO": "E. Europe", "SK": "E. Europe", "HR": "E. Europe",
     "RS": "E. Europe", "SI": "E. Europe", "BG": "E. Europe",
     "RU": "E. Europe", "EE": "E. Europe", "MK": "E. Europe",
+    "LT": "E. Europe",
     # Asia-Pacific
     "CN": "Asia-Pacific", "JP": "Asia-Pacific", "AU": "Asia-Pacific",
     "KR": "Asia-Pacific", "SG": "Asia-Pacific", "HK": "Asia-Pacific",
@@ -109,11 +110,11 @@ REGION_MAP = {
     # Latin America
     "BR": "Latin America", "AR": "Latin America", "CL": "Latin America",
     "CO": "Latin America", "UY": "Latin America", "PE": "Latin America",
-    "BB": "Latin America", "EC": "Latin America",
+    "BB": "Latin America", "EC": "Latin America", "VE": "Latin America",
     # Middle East
     "IL": "Middle East", "SA": "Middle East", "AE": "Middle East",
     "IR": "Middle East", "KW": "Middle East", "JO": "Middle East",
-    "PS": "Middle East", "TR": "Middle East",
+    "PS": "Middle East", "TR": "Middle East", "QA": "Middle East",
     # Africa
     "ZA": "Africa", "EG": "Africa", "TN": "Africa", "DZ": "Africa",
     "LY": "Africa", "MA": "Africa", "NA": "Africa",

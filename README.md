@@ -7,7 +7,7 @@ This repo merges two earlier projects into one shared pipeline:
 - [se-author-gender-diversity](https://github.com/RemainingDelta/se-author-gender-diversity): gender of authors, using a bronze/silver/gold pipeline and a React dashboard
 - [geo_data](https://github.com/amyhoyt625/geo_data): geography of authors, using DBLP scraping, OpenAlex affiliations, and analysis notebooks
 
-> **Status: baseline scaffold only.** This repo has the folder structure, shared config, and testing/CI setup, and nothing else yet. None of the pipeline code from either source repo has been moved over. See [TODO](#todo-not-yet-done).
+> **Status:** the pipeline runs end to end for ICSE, ECSA and ICSA, 2007–2025 (main research track only), and its gold output has been checked against both source repos' published results. Findings are in [docs/RESULTS.md](docs/RESULTS.md). Still open: the dashboard and MSR. See [Open work](#open-work).
 
 ## Structure
 
@@ -17,15 +17,17 @@ SE-Authorship-Diversity/
 │   ├── ingest/        # Shared code that pulls data from DBLP and OpenAlex (used by both gender and geo)
 │   ├── gender/        # Gender-only steps: cleaning names, Genderize lookups, classification
 │   ├── geo/           # Geo-only steps: affiliation → country → region, regional statistics
-│   └── shared/
-│       └── config.py  # Single source of truth: venues, year range, region taxonomy
+│   ├── shared/
+│   │   ├── config.py  # Single source of truth: venues, year range, region taxonomy
+│   │   └── ...        # Silver builder, name matcher, gender × region gold, validation
+│   └── run_pipeline.py  # Runs every stage in order, or one with --stage
 ├── data/
 │   ├── bronze/        # Raw API responses, stored unchanged (DBLP, OpenAlex, Genderize)
 │   ├── silver/        # Cleaned data joined into one row per author per paper
 │   └── gold/          # Summary tables that the analysis and dashboard read
-├── app/               # Dashboard (empty, see TODO)
+├── app/               # Dashboard (not built yet, #17)
 ├── tests/             # pytest suite; conftest.py puts src/ on sys.path
-├── docs/              # Methodology, data dictionary, limitations
+├── docs/              # Schema, limitations, results
 └── .github/workflows/ # CI: ruff lint/format on src/, pytest on tests/
 ```
 
@@ -36,11 +38,36 @@ SE-Authorship-Diversity/
 ```bash
 python -m venv .venv && source .venv/bin/activate
 make install
-cp .env.example .env   # add your GENDERIZE_API_KEY
+cp .env.example .env   # add GENDERIZE_API_KEY and OPENALEX_MAILTO
 make ci                # ruff lint + format check + pytest (same as GitHub Actions)
 ```
 
 Other targets: `make lint`, `make fix` (auto-format), `make test`, `make clean`, `make help`.
+
+## Running the pipeline
+
+```
+dblp → main-track → openalex → genderize → silver → gold
+```
+
+```bash
+make pipeline                    # every stage except dblp (the filtered DBLP file is committed)
+make pipeline STAGE=gold         # one stage
+PYTHONPATH=src python -m shared.validate_gold   # compare gold with the source repos' published numbers
+```
+
+**What's committed and what isn't:**
+
+| Data | Committed? | Notes |
+|---|---|---|
+| `data/bronze/dblp/` | yes | Filtered DBLP records. Regenerate only from a new dump (below) |
+| `data/bronze/openalex/` | **no** | ~3,800 raw responses, free to re-fetch. On a fresh clone, run `make pipeline STAGE=openalex` **before** `STAGE=silver`. Without them, silver is built with no affiliations and every region becomes `unknown` |
+| `data/bronze/genderize/` | yes | Paid lookups. Never regenerate it (see below) |
+| `data/silver/`, `data/gold/` | yes | Rebuild with `STAGE=silver` then `STAGE=gold` |
+
+A fresh OpenAlex fetch gets OpenAlex's current data, which it revises over time, so regional numbers can shift slightly from the committed gold.
+
+**Genderize is paid.** The cache holds every name already paid for, starting with the gender repo's 10,822. Only names missing from it are sent, after a yes/no prompt, and the cache is saved after every batch. Check the cost first with `PYTHONPATH=src python -m gender.genderize --dry-run`. The cache is keyed on DBLP names after `clean_name()`, so changing `clean_name()` would re-buy names already paid for.
 
 ### DBLP data (one-time, only needed to re-run ingestion)
 
@@ -59,26 +86,18 @@ DBLP's search API and HTML pages are behind an anti-bot check that blocks plain 
 All of these live in `src/shared/config.py`, and the reasoning is written out in comments there.
 
 - **Regions:** Middle East and Africa are kept as **separate** regions, giving seven regions plus `Other`. `geo_data` used three versions of this split. The data it actually produced, and its written methodology, both use separate regions. The merged label `Middle East & Africa` can be applied when making charts (`REGION_ROLLUPS`), but it should never be stored in silver/gold data.
-- **ICSA lineage:** ICSA is WICSA before 2017 and ICSA from 2017 on. `geo_data` filled the years with no WICSA (2010, 2013) using ECSA. We don't do that here, because ECSA is now its own venue and those papers would be counted twice. This is still a provisional default (see TODO).
+- **ICSA lineage:** ICSA is WICSA before 2017 and ICSA from 2017 on. `geo_data` filled the years with no WICSA (2010, 2013) using ECSA. We don't do that here, because ECSA is now its own venue and those papers would be counted twice, so ICSA has no 2010 or 2013 data.
+- **Joint WICSA/ECSA years (2009, 2012):** stored under ICSA with `joint_wicsa_ecsa: true`. They're left out of per-venue trends by default and counted once in combined totals.
 
-## TODO (not yet done)
+## Docs
 
-Each item below is meant to become its own GitHub issue.
+- [docs/SCHEMA.md](docs/SCHEMA.md): silver fields, allowed values, and the unit each gold file counts
+- [docs/LIMITATIONS.md](docs/LIMITATIONS.md): what the data can't tell you (main-track rule, name matching, OpenAlex revisions)
+- [docs/RESULTS.md](docs/RESULTS.md): findings from the current gold files
 
-1. **Choose one DBLP collection method.** The gender repo uses the DBLP search API (`venue:X:`), and the geo repo scrapes DBLP table-of-contents pages for each year (and handles volume-split years like ICSE 2010/2015). Pick one, implement it in `src/ingest/`, and make it read `VENUES` / `YEARS` from config.
-2. **Merge the OpenAlex code.** Both repos call OpenAlex: gender for topics, geo for affiliations and country codes. Build one shared fetcher in `src/ingest/` that gets topics, institutions, and country codes for each DOI in a single pass, and caches the results in `data/bronze/`.
-3. **Settle how ICSA/WICSA/ECSA years are counted.** Check `ICSA_LINEAGE` against DBLP. Decide which venue the joint WICSA/ECSA years (2009, 2012) count toward. The gender repo dropped those years entirely.
-4. **Move the gender pipeline over.** Port name cleaning, Genderize lookup with caching, and gender classification into `src/gender/`, and bring their existing tests with them.
-   - **Genderize costs money, so reuse the existing cache.** Seed `data/bronze/genderize/gender_lookup.json` from the gender repo, which has 10,822 names already looked up. Only send names that aren't in the cache to the API.
-   - The cache is keyed by the full DBLP name after `clean_name()`. Port `clean_name()` without any changes in behavior. If it changes, the keys stop matching and names that were already paid for get queried again.
-   - Have the fetcher print how many names it would send to the API, and require confirmation before running a paid batch.
-5. **Move the geo pipeline over.** Port the region assignment and the proportion/count scripts into `src/geo/`, using `REGION_MAP` from config. Rewrite the notebooks so they read gold data instead of keeping their own `REGION_ORDER` and color settings.
-6. **Define the silver/gold data formats.** Agree on one author-paper record that holds both gender and region fields, and document it in `docs/`.
-7. **Decide on the dashboard.** Options: extend the gender repo's React/Vite app, adapt the geo notebooks/maps, or build something new. Then fill in `app/` and add the frontend lint workflow back (`lint-frontend.yml` from the gender repo was left out for now because `app/` is empty).
-8. **Combine the dependencies.** `requirements.txt` is copied from the gender repo and only has requests, python-dotenv, ruff, and pytest. Add only the geo packages that are actually used (probably pandas, plus geopandas/folium if the maps are kept). Also change `test.yml` to install from `requirements.txt`.
-9. **Add MSR as a stretch venue.** Once the pipeline is stable, run it with `STRETCH_VENUES` included.
-10. **Write the docs.** Combine the methodology and limitations notes from both repos into `docs/` (DATA, LIMITATIONS, RESULTS).
-11. **Move the data over or regenerate it.** Decide whether to copy the existing bronze data from both repos or fetch it again for the new 2007–2025 range. The gender repo covers 2008–2023 and the geo repo covers 2010–2025. DBLP and OpenAlex are free to fetch again, but the Genderize cache must be copied over, not regenerated (see #4).
+## Open work
+
+Tracked as [GitHub issues](https://github.com/RemainingDelta/SE-Authorship-Diversity/issues). The main ones are the dashboard (#17) and MSR as a stretch venue (#18).
 
 ## Credits
 

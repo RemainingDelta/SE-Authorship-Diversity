@@ -12,10 +12,13 @@ PYTHONPATH=src python -m geo.gold <silver_rows.json> [out_dir]
 """
 
 import json
+import logging
 import pathlib
 import sys
 
-from shared.config import REGIONS, UNKNOWN_REGION
+from shared.config import REGIONS, UNKNOWN_REGION, UNMAPPED_REGION
+
+logger = logging.getLogger(__name__)
 
 ROOT = pathlib.Path(__file__).parents[2]
 OUTPUT_DIR = ROOT / "data" / "gold"
@@ -89,9 +92,17 @@ def _country_order(counts):
 
 def region_stats(rows):
     """Count papers per venue, year, and region."""
+    # geo.affiliation files codes missing from REGION_MAP under "Other" without
+    # complaint; new venues or an OpenAlex refetch can bring such countries in.
+    unmapped = set()
     for row in rows:
         if row["region"] not in REGION_LABELS:
             raise ValueError(f"Unexpected region: {row['region']!r}")
+        if row["region"] == UNMAPPED_REGION:
+            unmapped.add(row["country_code"])
+    if unmapped:
+        codes = ", ".join(sorted(unmapped))
+        logger.warning("Not in REGION_MAP, counted as Other: %s", codes)
     return _aggregate(rows, "region", _region_order)
 
 
