@@ -26,6 +26,21 @@ from shared.name_match import names_match
     # Family name first in OpenAlex
     ("Daniel Doyle", "Doyle Daniel"),
     ("Jun Nomura", "Nomura Jun"),
+    # Turkish dotless i (U+0131) has no Unicode decomposition
+    ("Gül Çalikli", "Gül Çalıklı"),
+    ("Cemal Yilmaz 0001", "Cemal Yılmaz"),
+    # Dotless i with a combining acute accent
+    ("Thaís Batista", "Thaı́s Batista"),
+    # Same name parts in a different order
+    ("N. Variyam Vinodchandran", "Vinodchandran N. Variyam"),
+    ("Duy Cu Nguyen", "Cu Duy Nguyen"),
+    # Single-word names
+    ("Madonna", "Madonna"),
+    # Given name as one word on one side, in parts on the other
+    ("Peiming Liu", "Pei-Ming Liu"),
+    ("De-Jiu Chen", "DeJiu Chen"),
+    ("Jinsong Dong 0001", "Jin Song Dong"),
+    ("Chengpeng Li 0002", "Cheng‐Peng Li"),
 ])
 def test_names_match(dblp_name, openalex_name):
     assert names_match(dblp_name, openalex_name)
@@ -39,6 +54,13 @@ def test_names_match(dblp_name, openalex_name):
     ("Sang Kil Cha", "Sang Kil"),
     # Swapped order still needs both names to agree
     ("Daniel Doyle", "Doyle David"),
+    # Any order still needs the same name parts on both sides
+    ("Anna Maria Rossi", "Maria Rossi"),
+    # Joined given names must be identical, and surnames must still agree
+    ("Peiming Liu", "Pei-Ling Liu"),
+    ("Jinhan Kim", "Jin-Han Park"),
+    # Initials are never glued onto a given name
+    ("Ann A. Lee", "Anna Lee"),
     # Empty names never match
     ("", "Wei Zhang"),
 ])

@@ -63,7 +63,7 @@ Silver is stored as a JSON array of row objects. The worked example is `tests/fi
 
 The join key is DOI, then author.
 
-1. Each DBLP author is matched by name to an authorship in the OpenAlex work. The exact name-normalisation rule belongs to the ingest ticket. It needs to cope with accents, `0001`-style suffixes and swapped given/family names (OpenAlex has e.g. `Nomura Jun` for DBLP's `Jun Nomura`).
+1. Each DBLP author is matched by name to an authorship in the OpenAlex work, using `names_match()` in `src/shared/name_match.py`, whose docstring lists the rules. What it still misses is in `docs/LIMITATIONS.md`.
 2. `affiliations` come from the **matched** authorship, not from whichever authorship sits at the same index.
 3. `position_mismatch` is:
    - `false` when the matched authorship's index equals `author_position`;
@@ -73,22 +73,29 @@ The join key is DOI, then author.
 
 Use `position_mismatch` to measure how often the two sources disagree, and to filter rows if a chart needs strict matching.
 
-## Gold files (outline)
+## Gold files
 
-Gold files are what the dashboard reads. Each one names its unit, so gender shares and region shares are never compared across different units. The exact file layout is left to the gender, geo and dashboard tickets. What's fixed here is the unit.
+Gold files are what the dashboard reads, all in `data/gold/`. Each one names its unit, so gender shares and region shares are never compared across different units. Each file is a JSON array with one object per venue × year (× region for `gender_by_region.json`), keyed by `venue`, `year` and `joint_wicsa_ecsa`:
+
+- `gender_yearly.json`: `all_authors` and `first_authors`, each `{counts: {gender_label: n}, percentages: {female-presenting, male-presenting}}`
+- `region_yearly.json` / `country_yearly.json`: `total_papers`, `counts: {region or country_code: n}`, `percentages` (same keys)
+- `gender_by_region.json`: `region`, `counts: {gender_label: n}`, `percentages: {female-presenting, male-presenting}`
+
+Percentages leave out `unclassified` and `unknown` for gender, and are rounded to 2 decimals.
 
 | File | Unit | What it counts |
 |---|---|---|
-| `gender_by_year.json` | **authors** (author slots: one per silver row, so someone with three papers counts three times) | Per venue × year: count of each `gender_label`, plus the same breakdown for first authors (`author_position == 0`) |
-| `region_by_year.json` | **papers** | Per venue × year: number of papers with at least one author in each region (geo_data's method). A paper counts once in every region it touches, so shares add up to more than 100%. The denominator is all papers. Papers whose authors are all `unknown` are reported as their own count |
+| `gender_yearly.json` | **authors** (author slots: one per silver row, so someone with three papers counts three times) | Per venue × year: count of each `gender_label`, plus the same breakdown for first authors (`author_position == 0`) |
+| `region_yearly.json` | **papers** | Per venue × year: number of papers with at least one author in each region (geo_data's method). A paper counts once in every region it touches, so shares add up to more than 100%. The denominator is all papers. Papers whose authors are all `unknown` are reported as their own count |
+| `country_yearly.json` | **papers** | Same as `region_yearly.json`, by `country_code` |
 | `gender_by_region.json` | **authors** (author slots) | Region (from `country_code`, i.e. primary affiliation) × `gender_label`, per venue × year |
-| `topic_stats.json` | **authors** (author slots) | `primary_topic` × `gender_label`, per venue |
+| `topic_stats.json` | **authors** (author slots) | `primary_topic` × `gender_label`, per venue. **Not built yet** |
 
-Notes for whoever builds these:
+Notes:
 
 - `joint_wicsa_ecsa` rows are left out of per-venue trend lines by default, and counted once in combined totals.
 - ICSE 2011–2013 cover every track (see `docs/LIMITATIONS.md`). Gold keeps them, and charts flag them.
-- Per-region author counts use the primary affiliation. Per-region paper counts use **all** affiliations of every author.
+- Every count uses each author's **primary** (first) affiliation, the `country_code` and `region` on the silver row. geo_data counted every affiliation instead. Checked on ICSE 2022–2024, that changes regional shares by well under one percentage point.
 
 ## Fixtures
 

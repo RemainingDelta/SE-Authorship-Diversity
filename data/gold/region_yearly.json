@@ -35,23 +35,23 @@
     "counts": {
       "North America": 5,
       "W. Europe": 26,
-      "E. Europe": 1,
+      "E. Europe": 2,
       "Asia-Pacific": 1,
-      "Latin America": 4,
+      "Latin America": 5,
       "Middle East": 0,
       "Africa": 0,
-      "Other": 2,
+      "Other": 0,
       "unknown": 0
     },
     "percentages": {
       "North America": 13.51,
       "W. Europe": 70.27,
-      "E. Europe": 2.7,
+      "E. Europe": 5.41,
       "Asia-Pacific": 2.7,
-      "Latin America": 10.81,
+      "Latin America": 13.51,
       "Middle East": 0.0,
       "Africa": 0.0,
-      "Other": 5.41,
+      "Other": 0.0,
       "unknown": 0.0
     }
   },
@@ -149,7 +149,7 @@
       "W. Europe": 26,
       "E. Europe": 2,
       "Asia-Pacific": 2,
-      "Latin America": 2,
+      "Latin America": 3,
       "Middle East": 2,
       "Africa": 0,
       "Other": 0,
@@ -160,7 +160,7 @@
       "W. Europe": 76.47,
       "E. Europe": 5.88,
       "Asia-Pacific": 5.88,
-      "Latin America": 5.88,
+      "Latin America": 8.82,
       "Middle East": 5.88,
       "Africa": 0.0,
       "Other": 0.0,
@@ -205,7 +205,7 @@
       "W. Europe": 22,
       "E. Europe": 1,
       "Asia-Pacific": 3,
-      "Latin America": 1,
+      "Latin America": 2,
       "Middle East": 2,
       "Africa": 0,
       "Other": 0,
@@ -216,7 +216,7 @@
       "W. Europe": 88.0,
       "E. Europe": 4.0,
       "Asia-Pacific": 12.0,
-      "Latin America": 4.0,
+      "Latin America": 8.0,
       "Middle East": 8.0,
       "Africa": 0.0,
       "Other": 0.0,
@@ -429,7 +429,7 @@
       "W. Europe": 23,
       "E. Europe": 0,
       "Asia-Pacific": 2,
-      "Latin America": 4,
+      "Latin America": 5,
       "Middle East": 2,
       "Africa": 1,
       "Other": 0,
@@ -440,7 +440,7 @@
       "W. Europe": 85.19,
       "E. Europe": 0.0,
       "Asia-Pacific": 7.41,
-      "Latin America": 14.81,
+      "Latin America": 18.52,
       "Middle East": 7.41,
       "Africa": 3.7,
       "Other": 0.0,
@@ -653,7 +653,7 @@
       "W. Europe": 15,
       "E. Europe": 0,
       "Asia-Pacific": 1,
-      "Latin America": 0,
+      "Latin America": 1,
       "Middle East": 0,
       "Africa": 0,
       "Other": 0,
@@ -664,7 +664,7 @@
       "W. Europe": 71.43,
       "E. Europe": 0.0,
       "Asia-Pacific": 4.76,
-      "Latin America": 0.0,
+      "Latin America": 4.76,
       "Middle East": 0.0,
       "Africa": 0.0,
       "Other": 0.0,
@@ -962,9 +962,9 @@
       "E. Europe": 1,
       "Asia-Pacific": 9,
       "Latin America": 2,
-      "Middle East": 2,
+      "Middle East": 3,
       "Africa": 0,
-      "Other": 1,
+      "Other": 0,
       "unknown": 2
     },
     "percentages": {
@@ -973,9 +973,9 @@
       "E. Europe": 1.12,
       "Asia-Pacific": 10.11,
       "Latin America": 2.25,
-      "Middle East": 2.25,
+      "Middle East": 3.37,
       "Africa": 0.0,
-      "Other": 1.12,
+      "Other": 0.0,
       "unknown": 2.25
     }
   },
@@ -1125,7 +1125,7 @@
     "joint_wicsa_ecsa": false,
     "total_papers": 242,
     "counts": {
-      "North America": 149,
+      "North America": 150,
       "W. Europe": 97,
       "E. Europe": 2,
       "Asia-Pacific": 39,
@@ -1133,10 +1133,10 @@
       "Middle East": 5,
       "Africa": 3,
       "Other": 0,
-      "unknown": 5
+      "unknown": 4
     },
     "percentages": {
-      "North America": 61.57,
+      "North America": 61.98,
       "W. Europe": 40.08,
       "E. Europe": 0.83,
       "Asia-Pacific": 16.12,
@@ -1144,7 +1144,7 @@
       "Middle East": 2.07,
       "Africa": 1.24,
       "Other": 0.0,
-      "unknown": 2.07
+      "unknown": 1.65
     }
   },
   {
@@ -1377,7 +1377,7 @@
     "joint_wicsa_ecsa": false,
     "total_papers": 199,
     "counts": {
-      "North America": 107,
+      "North America": 108,
       "W. Europe": 44,
       "E. Europe": 1,
       "Asia-Pacific": 109,
@@ -1388,7 +1388,7 @@
       "unknown": 3
     },
     "percentages": {
-      "North America": 53.77,
+      "North America": 54.27,
       "W. Europe": 22.11,
       "E. Europe": 0.5,
       "Asia-Pacific": 54.77,

@@ -4,6 +4,8 @@ import pathlib
 import pytest
 
 from geo.gold import (
+    OUTPUT_DIR,
+    REGION_FILENAME,
     country_stats,
     main,
     region_stats,
@@ -11,7 +13,7 @@ from geo.gold import (
     write_region_yearly,
 )
 
-from shared.config import REGIONS, UNKNOWN_REGION
+from shared.config import REGIONS, UNKNOWN_REGION, UNMAPPED_REGION
 
 FIXTURES = pathlib.Path(__file__).parent / "fixtures"
 
@@ -198,3 +200,20 @@ def test_main_writes_both_gold_files_from_silver_file(tmp_path):
     country = json.loads((tmp_path / "country_yearly.json").read_text(encoding="utf-8"))
     assert region == region_stats(rows)
     assert country == country_stats(rows)
+
+# ── countries missing from REGION_MAP ─────────────────────────────────────────
+
+
+def test_region_stats_warns_about_unmapped_countries(caplog):
+    rows = [
+        make_row("10.1/a", "ZZ", UNMAPPED_REGION),
+        make_row("10.1/b", "US", "North America"),
+    ]
+    with caplog.at_level("WARNING"):
+        region_stats(rows)
+    assert "Not in REGION_MAP, counted as Other: ZZ" in caplog.text
+
+
+def test_committed_gold_has_no_unmapped_countries():
+    rows = json.loads((OUTPUT_DIR / REGION_FILENAME).read_text(encoding="utf-8"))
+    assert all(row["counts"][UNMAPPED_REGION] == 0 for row in rows)
